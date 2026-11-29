@@ -1408,6 +1408,8 @@ Construct a B+ -tree for the following set of search-key values using bulk loadi
 
 -------------
 
+## 四、Hash Index
+
 ### 1. 哈希基本原理
 
 **哈希（Hashing）通过计算搜索键的函数值，确定应当访问的桶（bucket），再在桶内定位目标条目。** 它将“根据键值查找数据”转化为“计算位置并检查相应存储区域”的过程。
