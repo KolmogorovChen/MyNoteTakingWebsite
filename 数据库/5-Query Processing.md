@@ -22,7 +22,7 @@
 
   按照计划**访问**数据、**执行**各项操作，并返回查询**结果**。
 
-<img src="E:/科广第一学期/5012 Advanced Database Management for Data Science/我的笔记/figures/5-Query Processing/1-overview.png" alt="1-overview" style="zoom:60%;" />
+<img src="figures/5-Query Processing/1-overview.png" alt="1-overview" style="zoom:60%;" />
 
 ---------------
 
@@ -254,7 +254,7 @@ $$
 C_{\mathrm{tree}}=HT_i+p+n
 $$
 
-<img src="E:/科广第一学期/5012 Advanced Database Management for Data Science/我的笔记/figures/5-Query Processing/2-A5.png" alt="2-A5" style="zoom:60%;" />
+<img src="figures/5-Query Processing/2-A5.png" alt="2-A5" style="zoom:60%;" />
 
 哈希索引的成本为
 $$
@@ -267,7 +267,7 @@ $$
 
 **Cost Estimates: Selection - Equality Search**
 
-<img src="E:/科广第一学期/5012 Advanced Database Management for Data Science/我的笔记/figures/5-Query Processing/3-Equality.png" alt="3-Equality" style="zoom:60%;" />
+<img src="figures/5-Query Processing/3-Equality.png" alt="3-Equality" style="zoom:60%;" />
 
 ---
 
@@ -307,7 +307,7 @@ Use linear search, binary search or indexes as follows。
 
 示例：
 
-<img src="E:/科广第一学期/5012 Advanced Database Management for Data Science/我的笔记/figures/5-Query Processing/2-A5.png" alt="2-A5" style="zoom:60%;" />
+<img src="figures/5-Query Processing/2-A5.png" alt="2-A5" style="zoom:60%;" />
 
 $A \ge 12$：
 
@@ -528,7 +528,7 @@ $$
 | 输入缓冲页 2 | 保存第二个文件当前正在处理的一页。 |
 | 输出缓冲页   | 暂存已经确定顺序的输出记录。       |
 
-<img src="E:/科广第一学期/5012 Advanced Database Management for Data Science/我的笔记/figures/5-Query Processing/4-External Sorting.png" alt="4-External Sorting" style="zoom:60%;" />
+<img src="figures/5-Query Processing/4-External Sorting.png" alt="4-External Sorting" style="zoom:60%;" />
 
 归并按照以下步骤执行。
 
@@ -539,7 +539,7 @@ $$
 5. 输出缓冲写满时，将其写入磁盘，然后继续输出。
 6. 所有输入处理完毕后，将输出缓冲中剩余的记录写出。
 
-<img src="E:/科广第一学期/5012 Advanced Database Management for Data Science/我的笔记/figures/5-Query Processing/2-External Sorting-2.png" alt="4-External Sorting" style="zoom:60%;" />
+<img src="figures/5-Query Processing/2-External Sorting-2.png" alt="4-External Sorting" style="zoom:60%;" />
 
 由于每个输入文件内部已经有序，其剩余记录都不会小于当前首记录。因此，比较各输入的当前首记录，就能确定下一条输出记录。
 
@@ -624,7 +624,7 @@ $$
    4. 如果该输入缓冲页变空，则读取对应有序段的下一页（如果存在），补充到该缓冲页中。
 4. 直到所有输入缓冲页均为空，结束归并。
 
-<img src="E:/科广第一学期/5012 Advanced Database Management for Data Science/我的笔记/figures/5-Query Processing/5-External Sort-Merge Algorithm.png" alt="5-External Sort-Merge Algorithm" style="zoom:75%;" />
+<img src="figures/5-Query Processing/5-External Sort-Merge Algorithm.png" alt="5-External Sort-Merge Algorithm" style="zoom:75%;" />
 
 **逐趟减少有序段数量**
 
@@ -1105,4 +1105,6 @@ $$
 $$
 
 合并时，应处理同一记录对同时满足多个条件造成的重复匹配。分别执行连接的方式主要适合各条件都能有效限制结果规模的情况。
+
+-------
 
